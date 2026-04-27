@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-11T12:16:37.586454" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login Page" source="E:\Capgemini\gullylab\tests\functional\test_login_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-11T12:16:37.898365" elapsed="0.002060"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:16:37.900971" level="INFO">${url} = https://gullylabs.com/</msg>
+<var>${url}</var>
+<arg>baseurl</arg>
+<status status="PASS" start="2026-04-11T12:16:37.900725" elapsed="0.000289"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:16:37.901259" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-11T12:16:37.901140" elapsed="0.000148"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:16:37.901494" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-11T12:16:37.901388" elapsed="0.000131"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:16:37.902557" level="INFO">${BASE_URL} = https://gullylabs.com/</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:16:37.901630" elapsed="0.000985"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:16:37.903580" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:16:37.902777" elapsed="0.000850"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:16:37.904476" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:16:37.903767" elapsed="0.000781"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:16:37.896569" elapsed="0.008099"/>
+</kw>
+<test id="s1-t1" name="TC001_Login_User" line="11">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:37.905913" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-11T12:16:37.905675" elapsed="6.852605"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-11T12:16:44.758790" elapsed="0.413089"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-11T12:16:37.905401" elapsed="7.267017"/>
+</kw>
+<kw name="Click on account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${account}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-11T12:16:45.174301" elapsed="0.696053"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:45.871476" level="INFO">Clicking element 'xpath=//a[@href="/account/login"]'.</msg>
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:16:45.870766" elapsed="3.109170"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:16:48.982044" level="INFO">TAKES YOU TO MY ACCOUNT</msg>
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:16:48.980671" elapsed="0.001656"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="PASS" start="2026-04-11T12:16:45.173631" elapsed="3.809140"/>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:48.987713" level="INFO">Typing text 'moviedekhle123@gmail.com' into text field 'xpath=//input[@id="CustomerEmail"]'.</msg>
+<arg>${login_email}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:16:48.985683" elapsed="0.380158"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:16:49.367138" level="INFO">EMAIL IS GIVEN</msg>
+<arg>EMAIL IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:16:49.366334" elapsed="0.000968"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:49.368256" level="INFO">Typing text 'gully@movie' into text field 'xpath=//input[@id="CustomerPassword"]'.</msg>
+<arg>${login_password}</arg>
+<arg>${pwd}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:16:49.367655" elapsed="0.261009"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:16:49.629946" level="INFO">PASSWORD IS GIVEN</msg>
+<arg>PASSWORD IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:16:49.629171" elapsed="0.000937"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:49.631288" level="INFO">Clicking element 'xpath=//button[text()="Sign in"]'.</msg>
+<arg>${login_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:16:49.630663" elapsed="3.549036"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:16:53.180512" level="INFO">LOGIN BUTTON IS CLICKED</msg>
+<arg>LOGIN BUTTON IS CLICKED</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:16:53.180011" elapsed="0.000595"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:53.266084" level="INFO">Current page contains text 'Account'.</msg>
+<arg>Account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-04-11T12:16:53.180825" elapsed="0.085445"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:53.299642" level="INFO">Current page contains text 'Log out'.</msg>
+<arg>Log out</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-04-11T12:16:53.266723" elapsed="0.033164"/>
+</kw>
+<arg>${USER_EMAIL}</arg>
+<arg>${USER_PWD}</arg>
+<doc>this will sign in the user</doc>
+<status status="PASS" start="2026-04-11T12:16:48.984188" elapsed="4.315984"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-11T12:16:53.301501" elapsed="6.476183"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:16:53.300951" elapsed="6.477029"/>
+</kw>
+<doc>Complete login process</doc>
+<tag>functional</tag>
+<status status="PASS" start="2026-04-11T12:16:37.904753" elapsed="21.873993"/>
+</test>
+<test id="s1-t2" name="TC002_Logout_functionality" line="18">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:16:59.783783" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-11T12:16:59.783229" elapsed="10.387638"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-11T12:17:10.171191" elapsed="0.141940"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-11T12:16:59.782548" elapsed="10.532637"/>
+</kw>
+<kw name="Click on account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${account}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-11T12:17:10.331821" elapsed="0.803711"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:11.138942" level="INFO">Clicking element 'xpath=//a[@href="/account/login"]'.</msg>
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:17:11.136928" elapsed="3.088591"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:17:14.227612" level="INFO">TAKES YOU TO MY ACCOUNT</msg>
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.226229" elapsed="0.001560"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="PASS" start="2026-04-11T12:17:10.327883" elapsed="3.900090"/>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:14.231365" level="INFO">Typing text 'moviedekhle123@gmail.com' into text field 'xpath=//input[@id="CustomerEmail"]'.</msg>
+<arg>${login_email}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.230636" elapsed="0.347276"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:17:14.579132" level="INFO">EMAIL IS GIVEN</msg>
+<arg>EMAIL IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.578344" elapsed="0.000970"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:14.580373" level="INFO">Typing text 'gully@movie' into text field 'xpath=//input[@id="CustomerPassword"]'.</msg>
+<arg>${login_password}</arg>
+<arg>${pwd}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.579700" elapsed="0.211562"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:17:14.792722" level="INFO">PASSWORD IS GIVEN</msg>
+<arg>PASSWORD IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.791918" elapsed="0.001033"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:14.793767" level="INFO">Clicking element 'xpath=//button[text()="Sign in"]'.</msg>
+<arg>${login_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:17:14.793307" elapsed="3.790763"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:17:18.584850" level="INFO">LOGIN BUTTON IS CLICKED</msg>
+<arg>LOGIN BUTTON IS CLICKED</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:17:18.584366" elapsed="0.000572"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:18.670695" level="INFO">Current page contains text 'Account'.</msg>
+<arg>Account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-04-11T12:17:18.585168" elapsed="0.085678"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:18.695300" level="INFO">Current page contains text 'Log out'.</msg>
+<arg>Log out</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-04-11T12:17:18.671106" elapsed="0.024367"/>
+</kw>
+<arg>${USER_EMAIL}</arg>
+<arg>${USER_PWD}</arg>
+<doc>this will sign in the user</doc>
+<status status="PASS" start="2026-04-11T12:17:14.228934" elapsed="4.466703"/>
+</kw>
+<kw name="Log out user" owner="login_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:17:18.698340" level="INFO">Clicking element 'xpath=//a[@href="/account/logout"]'.</msg>
+<arg>${logout_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:17:18.697686" elapsed="3.428761"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:17:22.127956" level="INFO">USER IS LOGGED OUT</msg>
+<arg>USER IS LOGGED OUT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:17:22.127002" elapsed="0.001125"/>
+</kw>
+<doc>This will log out the user</doc>
+<status status="PASS" start="2026-04-11T12:17:18.696520" elapsed="3.431827"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-11T12:17:22.130589" elapsed="6.446810"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:17:22.129461" elapsed="6.448189"/>
+</kw>
+<doc>Logout functionality</doc>
+<tag>functional</tag>
+<status status="PASS" start="2026-04-11T12:16:59.780901" elapsed="28.797140"/>
+</test>
+<status status="PASS" start="2026-04-11T12:16:37.588676" elapsed="50.990944"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login Page" id="s1" pass="2" fail="0" skip="0">Test Login Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-04T15:18:00.598447" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login Page" source="E:\Capgemini\gullylab\tests\functional\test_login_page.robot">
+<test id="s1-t1" name="TC01_Login_User" line="10">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-04T15:18:00.857740" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${url}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-04T15:18:00.857532" elapsed="6.438151"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-04T15:18:07.295907" elapsed="0.116057"/>
+</kw>
+<arg>https://gullylabs.com/</arg>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-04T15:18:00.856989" elapsed="6.555135"/>
+</kw>
+<kw name="Click on elements" owner="home_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-04T15:18:07.413688" level="INFO">Clicking element 'xpath=//i[@class="g-user"]'.</msg>
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-04T15:18:07.413046" elapsed="4.272820"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-04T15:18:11.686399" level="INFO">TAKES YOU TO MY ACCOUNT</msg>
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-04T15:18:11.686066" elapsed="0.000393"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-04T15:18:11.686886" level="INFO">Clicking element 'xpath=(//i[@class="g-search"])[2]'.</msg>
+<msg time="2026-04-04T15:18:13.230218" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-04T15:18:13.231706" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;i class="g-search"&gt;...&lt;/i&gt; is not clickable at point (1498, 67). Other element would receive the click: &lt;iframe style="opacity: 1; height: 100%; position: relative; background: none; display: block; border: 0 none transparent; margin: 0px; padding: 0px; z-index: 2;" allowtransparency="true" frameborder="0" width="100%" height="100%" class="razorpay-sso-frame" allow="otp-credentials; payment; clipboard-write; camera *" src="https://api.razorpay.com/v1/magic/widgets/sso?build=9e83a98756bbcbe6f14afd8dbb22fd0f28b832b4&amp;amp;key_id=rzp_live_O5m87Uh2vi3oq2&amp;amp;api=https%3A%2F%2Fapi.razorpay.com&amp;amp;is_magic_x=0&amp;amp;rzp_device_id=1.80276a72d3b57ba73785a16a7237f3a404e5913b.1775296086627.56150005&amp;amp;unified_session_id=SZN6LCKV04KSAC"&gt;&lt;/iframe&gt;
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff63ead29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63e7fa0d0+14e90]
+	chromedriver!(No symbol) [0x7ff63e55db2d]
+	chromedriver!(No symbol) [0x7ff63e5bf0e5]
+	chromedriver!(No symbol) [0x7ff63e5bc7fa]
+	chromedriver!(No symbol) [0x7ff63e5b9685]
+	chromedriver!(No symbol) [0x7ff63e5b8537]
+	chromedriver!(No symbol) [0x7ff63e5ab186]
+	chromedriver!(No symbol) [0x7ff63e5dff8a]
+	chromedriver!(No symbol) [0x7ff63e5aaa06]
+	chromedriver!(No symbol) [0x7ff63e603b9b]
+	chromedriver!(No symbol) [0x7ff63e5a9298]
+	chromedriver!(No symbol) [0x7ff63e5aa183]
+	chromedriver!GetHandleVerifier [0x7ff63eafde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff63eaf8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff63eb19d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff63e816785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63e81facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff63e803634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff63e8037e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff63e7e7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff30a3e8d7+17]
+	ntdll!RtlUserThreadStart [0x7fff32c6c48c+2c]
+</msg>
+<arg>${search_icon}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-04-04T15:18:11.686599" elapsed="1.560552">ElementClickInterceptedException: Message: element click intercepted: Element &lt;i class="g-search"&gt;...&lt;/i&gt; is not clickable at point (1498, 67). Other element would receive the click: &lt;iframe style="opacity: 1; height: 100%; position: relative; background: none; display: block; border: 0 none transparent; margin: 0px; padding: 0px; z-index: 2;" allowtransparency="true" frameborder="0" width="100%" height="100%" class="razorpay-sso-frame" allow="otp-credentials; payment; clipboard-write; camera *" src="https://api.razorpay.com/v1/magic/widgets/sso?build=9e83a98756bbcbe6f14afd8dbb22fd0f28b832b4&amp;amp;key_id=rzp_live_O5m87Uh2vi3oq2&amp;amp;api=https%3A%2F%2Fapi.razorpay.com&amp;amp;is_magic_x=0&amp;amp;rzp_device_id=1.80276a72d3b57ba73785a16a7237f3a404e5913b.1775296086627.56150005&amp;amp;unified_session_id=SZN6LCKV04KSAC"&gt;&lt;/iframe&gt;
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff63ead29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63e7fa0d0+14e90]
+	chromedriver!(No symbol) [0x7ff63e55db2d]
+	chromedriver!(No symbol) [0x7ff63e5bf0e5]
+	chromedriver!(No symbol) [0x7ff63e5bc7fa]
+	chromedriver!(No symbol) [0x7ff63e5b9685]
+	chromedriver!(No symbol) [0x7ff63e5b8537]
+	chromedriver!(No symbol) [0x7ff63e5ab186]
+	chromedriver!(No symbol) [0x7ff63e5dff8a]
+	chromedriver!(No symbol) [0x7ff63e5aaa06]
+	chromedriver!(No symbol) [0x7ff63e603b9b]
+	chromedriver!(No symbol) [0x7ff63e5a9298]
+	chromedriver!(No symbol) [0x7ff63e5aa183]
+	chromedriver!GetHandleVerifier [0x7ff63eafde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff63eaf8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff63eb19d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff63e816785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63e81facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff63e803634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff63e8037e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff63e7e7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff30a3e8d7+17]
+	ntdll!RtlUserThreadStart [0x7fff32c6c48c+2c]
+</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>TAKES YOU TO SEARCH</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-04T15:18:13.247413" elapsed="0.000061"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="FAIL" start="2026-04-04T15:18:07.412626" elapsed="5.834994">ElementClickInterceptedException: Message: element click intercepted: Element &lt;i class="g-search"&gt;...&lt;/i&gt; is not clickable at point (1498, 67). Other element would receive the click: &lt;iframe style="opacity: 1; height: 100%; position: relative; background: none; display: block; border: 0 none transparent; margin: 0px; padding: 0px; z-index: 2;" allowtransparency="true" frameborder="0" width="100%" height="100%" class="razorpay-sso-frame" allow="otp-credentials; payment; clipboard-write; camera *" src="https://api.razorpay.com/v1/magic/widgets/sso?build=9e83a98756bbcbe6f14afd8dbb22fd0f28b832b4&amp;amp;key_id=rzp_live_O5m87Uh2vi3oq2&amp;amp;api=https%3A%2F%2Fapi.razorpay.com&amp;amp;is_magic_x=0&amp;amp;rzp_device_id=1.80276a72d3b57ba73785a16a7237f3a404e5913b.1775296086627.56150005&amp;amp;unified_session_id=SZN6LCKV04KSAC"&gt;&lt;/iframe&gt;
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff63ead29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63e7fa0d0+14e90]
+	chromedriver!(No symbol) [0x7ff63e55db2d]
+	chromedriver!(No symbol) [0x7ff63e5bf0e5]
+	chromedriver!(No symbol) [0x7ff63e5bc7fa]
+	chromedriver!(No symbol) [0x7ff63e5b9685]
+	chromedriver!(No symbol) [0x7ff63e5b8537]
+	chromedriver!(No symbol) [0x7ff63e5ab186]
+	chromedriver!(No symbol) [0x7ff63e5dff8a]
+	chromedriver!(No symbol) [0x7ff63e5aaa06]
+	chromedriver!(No symbol) [0x7ff63e603b9b]
+	chromedriver!(No symbol) [0x7ff63e5a9298]
+	chromedriver!(No symbol) [0x7ff63e5aa183]
+	chromedriver!GetHandleVerifier [0x7ff63eafde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff63eaf8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff63eb19d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff63e816785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63e81facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff63e803634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff63e8037e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff63e7e7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff30a3e8d7+17]
+	ntdll!RtlUserThreadStart [0x7fff32c6c48c+2c]
+</status>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<doc>this will sign in the user</doc>
+<status status="NOT RUN" start="2026-04-04T15:18:13.248187" elapsed="0.000042"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-04T15:18:13.248846" elapsed="2.304705"/>
+</kw>
+<status status="PASS" start="2026-04-04T15:18:13.248602" elapsed="2.305232"/>
+</kw>
+<doc>Complete login process</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-04T15:18:00.856104" elapsed="14.698372">ElementClickInterceptedException: Message: element click intercepted: Element &lt;i class="g-search"&gt;...&lt;/i&gt; is not clickable at point (1498, 67). Other element would receive the click: &lt;iframe style="opacity: 1; height: 100%; position: relative; background: none; display: block; border: 0 none transparent; margin: 0px; padding: 0px; z-index: 2;" allowtransparency="true" frameborder="0" width="100%" height="100%" class="razorpay-sso-frame" allow="otp-credentials; payment; clipboard-write; camera *" src="https://api.razorpay.com/v1/magic/widgets/sso?build=9e83a98756bbcbe6f14afd8dbb22fd0f28b832b4&amp;amp;key_id=rzp_live_O5m87Uh2vi3oq2&amp;amp;api=https%3A%2F%2Fapi.razorpay.com&amp;amp;is_magic_x=0&amp;amp;rzp_device_id=1.80276a72d3b57ba73785a16a7237f3a404e5913b.1775296086627.56150005&amp;amp;unified_session_id=SZN6LCKV04KSAC"&gt;&lt;/iframe&gt;
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff63ead29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63e7fa0d0+14e90]
+	chromedriver!(No symbol) [0x7ff63e55db2d]
+	chromedriver!(No symbol) [0x7ff63e5bf0e5]
+	chromedriver!(No symbol) [0x7ff63e5bc7fa]
+	chromedriver!(No symbol) [0x7ff63e5b9685]
+	chromedriver!(No symbol) [0x7ff63e5b8537]
+	chromedriver!(No symbol) [0x7ff63e5ab186]
+	chromedriver!(No symbol) [0x7ff63e5dff8a]
+	chromedriver!(No symbol) [0x7ff63e5aaa06]
+	chromedriver!(No symbol) [0x7ff63e603b9b]
+	chromedriver!(No symbol) [0x7ff63e5a9298]
+	chromedriver!(No symbol) [0x7ff63e5aa183]
+	chromedriver!GetHandleVerifier [0x7ff63eafde0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff63eaf8588+313348]
+	chromedriver!GetHandleVerifier [0x7ff63eb19d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff63e816785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63e81facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff63e803634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff63e8037e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff63e7e7e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7fff30a3e8d7+17]
+	ntdll!RtlUserThreadStart [0x7fff32c6c48c+2c]
+</status>
+</test>
+<status status="FAIL" start="2026-04-04T15:18:00.599865" elapsed="14.959099"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login Page" id="s1" pass="0" fail="1" skip="0">Test Login Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

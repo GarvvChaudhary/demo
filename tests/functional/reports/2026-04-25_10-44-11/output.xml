@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-25T10:44:12.364000" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login Page" source="E:\Capgemini\gullylab\tests\functional\test_login_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-25T10:44:12.923548" elapsed="0.003227"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T10:44:12.927582" level="INFO">${url} = https://gullylabs.com/</msg>
+<var>${url}</var>
+<arg>baseurl</arg>
+<status status="PASS" start="2026-04-25T10:44:12.927232" elapsed="0.000418"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T10:44:12.928059" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-25T10:44:12.927862" elapsed="0.000241"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T10:44:12.928436" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-25T10:44:12.928253" elapsed="0.000225"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T10:44:12.930154" level="INFO">${BASE_URL} = https://gullylabs.com/</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T10:44:12.928671" elapsed="0.001608"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T10:44:12.931445" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T10:44:12.930530" elapsed="0.000968"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T10:44:12.933381" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T10:44:12.931628" elapsed="0.001827"/>
+</kw>
+<status status="PASS" start="2026-04-25T10:44:12.922508" elapsed="0.011048"/>
+</kw>
+<test id="s1-t1" name="TC001_Login_User" line="11">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-25T10:44:12.934881" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-25T10:44:12.934639" elapsed="16.996709"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-25T10:44:29.931789" elapsed="0.331292"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-25T10:44:12.934270" elapsed="17.329789"/>
+</kw>
+<kw name="Click on account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-04-25T10:44:36.377215" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-25T10:44:36.378885" level="FAIL">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</msg>
+<arg>${account}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-04-25T10:44:30.275598" elapsed="6.260385">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:36.536651" elapsed="0.000118"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:36.537085" elapsed="0.000092"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="FAIL" start="2026-04-25T10:44:30.272683" elapsed="6.264860">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<arg>${USER_EMAIL}</arg>
+<arg>${USER_PWD}</arg>
+<doc>this will sign in the user</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:36.538420" elapsed="0.000129"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-25T10:44:36.540320" elapsed="6.566152"/>
+</kw>
+<status status="PASS" start="2026-04-25T10:44:36.539476" elapsed="6.567274"/>
+</kw>
+<doc>Complete login process</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-25T10:44:12.933650" elapsed="30.173817">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</test>
+<test id="s1-t2" name="TC002_Logout_functionality" line="18">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-25T10:44:43.113601" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-25T10:44:43.112777" elapsed="8.792740"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-25T10:44:51.906185" elapsed="0.358946"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-25T10:44:43.111732" elapsed="9.153644"/>
+</kw>
+<kw name="Click on account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-04-25T10:44:59.336522" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-25T10:44:59.336966" level="FAIL">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</msg>
+<arg>${account}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-04-25T10:44:52.267086" elapsed="7.071953">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:59.339874" elapsed="0.000486"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:59.340894" elapsed="0.000082"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="FAIL" start="2026-04-25T10:44:52.266470" elapsed="7.074709">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<arg>${USER_EMAIL}</arg>
+<arg>${USER_PWD}</arg>
+<doc>this will sign in the user</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:59.341778" elapsed="0.000085"/>
+</kw>
+<kw name="Log out user" owner="login_page">
+<doc>This will log out the user</doc>
+<status status="NOT RUN" start="2026-04-25T10:44:59.342466" elapsed="0.000092"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-25T10:44:59.343835" elapsed="6.382400"/>
+</kw>
+<status status="PASS" start="2026-04-25T10:44:59.343304" elapsed="6.383262"/>
+</kw>
+<doc>Logout functionality</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-25T10:44:43.109908" elapsed="22.617304">Element 'xpath=//a[@href="/account/login"]' not visible after 5 seconds.</status>
+</test>
+<status status="FAIL" start="2026-04-25T10:44:12.368461" elapsed="53.361951"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="2" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login Page" id="s1" pass="0" fail="2" skip="0">Test Login Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

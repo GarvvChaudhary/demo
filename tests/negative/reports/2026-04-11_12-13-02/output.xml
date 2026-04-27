@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-11T12:13:02.638206" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Invalid Login Page" source="E:\Capgemini\gullylab\tests\negative\test_invalid_login_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-11T12:13:02.960404" elapsed="0.006591"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:13:02.968101" level="INFO">${url} = https://gullylabs.com/</msg>
+<var>${url}</var>
+<arg>baseurl</arg>
+<status status="PASS" start="2026-04-11T12:13:02.967553" elapsed="0.000675"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:13:02.968888" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-11T12:13:02.968552" elapsed="0.000422"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:13:02.969463" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-11T12:13:02.969206" elapsed="0.000319"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:13:02.972936" level="INFO">${BASE_URL} = https://gullylabs.com/</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:13:02.969796" elapsed="0.003303"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:13:02.975973" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:13:02.973460" elapsed="0.002738"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:13:02.978686" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:13:02.976583" elapsed="0.002250"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:13:02.958741" elapsed="0.020293"/>
+</kw>
+<test id="s1-t1" name="TC007_Invalid_user_login" line="11">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:13:02.982360" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-11T12:13:02.981580" elapsed="8.482295"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-11T12:13:11.464446" elapsed="0.140540"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-11T12:13:02.980784" elapsed="8.624432"/>
+</kw>
+<kw name="Click on account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${account}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-11T12:13:11.606771" elapsed="0.595283"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:13:12.206530" level="INFO">Clicking element 'xpath=//a[@href="/account/login"]'.</msg>
+<arg>${account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:13:12.204207" elapsed="3.603360"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:13:15.809937" level="INFO">TAKES YOU TO MY ACCOUNT</msg>
+<arg>TAKES YOU TO MY ACCOUNT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:13:15.808196" elapsed="0.001857"/>
+</kw>
+<doc>this will be used to click elements</doc>
+<status status="PASS" start="2026-04-11T12:13:11.606191" elapsed="4.204107"/>
+</kw>
+<kw name="Invalid user login" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:13:15.812045" level="INFO">Typing text 'harhs23@hotmail.com' into text field 'xpath=//input[@id="CustomerEmail"]'.</msg>
+<arg>${login_email}</arg>
+<arg>harhs23@hotmail.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:13:15.811654" elapsed="0.349587"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:13:16.162468" level="INFO">INVALID EMAIL IS GIVEN</msg>
+<arg>INVALID EMAIL IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:13:16.161628" elapsed="0.001010"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:13:16.163623" level="INFO">Typing text 'ABRACADABRA' into text field 'xpath=//input[@id="CustomerPassword"]'.</msg>
+<arg>${login_password}</arg>
+<arg>ABRACADABRA</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:13:16.163053" elapsed="0.231770"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:13:16.396165" level="INFO">INVALID PASSWORD IS GIVEN</msg>
+<arg>INVALID PASSWORD IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:13:16.395396" elapsed="0.000917"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:13:16.397215" level="INFO">Clicking element 'xpath=//a[@href="/account/logout"]'.</msg>
+<msg time="2026-04-11T12:13:16.640674" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-11T12:13:16.641145" level="FAIL">Element with locator 'xpath=//a[@href="/account/logout"]' not found.</msg>
+<arg>${logout_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-04-11T12:13:16.396674" elapsed="0.252057">Element with locator 'xpath=//a[@href="/account/logout"]' not found.</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>LOGIN BUTTON IS CLICKED</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-11T12:13:16.649903" elapsed="0.000153"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Incorrect email or password.</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-04-11T12:13:16.650504" elapsed="0.000088"/>
+</kw>
+<doc>this will check invalid credentials</doc>
+<status status="FAIL" start="2026-04-11T12:13:15.811016" elapsed="0.839970">Element with locator 'xpath=//a[@href="/account/logout"]' not found.</status>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-11T12:13:16.653338" elapsed="6.416362"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:13:16.652680" elapsed="6.417348"/>
+</kw>
+<doc>this will login user with invalid credentials</doc>
+<tag>negative</tag>
+<status status="FAIL" start="2026-04-11T12:13:02.979194" elapsed="20.091578">Element with locator 'xpath=//a[@href="/account/logout"]' not found.</status>
+</test>
+<status status="FAIL" start="2026-04-11T12:13:02.640110" elapsed="20.433652"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">negative</stat>
+</tag>
+<suite>
+<stat name="Test Invalid Login Page" id="s1" pass="0" fail="1" skip="0">Test Invalid Login Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

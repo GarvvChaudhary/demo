@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-11T10:53:10.668527" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login Page" source="E:\Capgemini\gullylab\tests\functional\test_login_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-11T10:53:10.960666" elapsed="0.002183"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T10:53:10.963369" level="INFO">${url} = None</msg>
+<var>${url}</var>
+<arg>base_url</arg>
+<status status="PASS" start="2026-04-11T10:53:10.963111" elapsed="0.000318"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T10:53:10.963933" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-11T10:53:10.963666" elapsed="0.000325"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T10:53:10.964356" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-11T10:53:10.964153" elapsed="0.000248"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T10:53:10.967173" level="INFO">${BASE_URL} = None</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T10:53:10.964585" elapsed="0.002776"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T10:53:10.969918" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T10:53:10.967752" elapsed="0.002337"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T10:53:10.971906" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T10:53:10.970541" elapsed="0.001467"/>
+</kw>
+<status status="PASS" start="2026-04-11T10:53:10.959643" elapsed="0.012517"/>
+</kw>
+<test id="s1-t1" name="TC01_Login_User" line="10">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-11T10:53:10.974829" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-11T10:53:10.974229" elapsed="1.768668"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-11T10:53:12.743127" elapsed="0.065098"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-11T10:53:10.973380" elapsed="1.835050"/>
+</kw>
+<kw name="Signing in the user" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T10:53:12.811206" level="INFO">Typing text 'moviedekhle123@gmail.com' into text field 'xpath=//input[@id="CustomerEmail"]'.</msg>
+<msg time="2026-04-11T10:53:13.143397" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-11T10:53:13.143736" level="FAIL">Element with locator 'xpath=//input[@id="CustomerEmail"]' not found.</msg>
+<arg>${login_email}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-04-11T10:53:12.810474" elapsed="0.379817">Element with locator 'xpath=//input[@id="CustomerEmail"]' not found.</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>EMAIL IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.190598" elapsed="0.000344"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${login_password}</arg>
+<arg>${pwd}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.191347" elapsed="0.000090"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>PASSWORD IS GIVEN</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.191689" elapsed="0.000067"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${login_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.192003" elapsed="0.000050"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>LOGIN BUTTON IS CLICKED</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.192190" elapsed="0.000037"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.192361" elapsed="0.000038"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Log out</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-04-11T10:53:13.192641" elapsed="0.000065"/>
+</kw>
+<arg>${USER_EMAIL}</arg>
+<arg>${USER_PWD}</arg>
+<doc>this will sign in the user</doc>
+<status status="FAIL" start="2026-04-11T10:53:12.809246" elapsed="0.383796">Element with locator 'xpath=//input[@id="CustomerEmail"]' not found.</status>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-11T10:53:13.194610" elapsed="6.384310"/>
+</kw>
+<status status="PASS" start="2026-04-11T10:53:13.194283" elapsed="6.384910"/>
+</kw>
+<doc>Complete login process</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-11T10:53:10.972291" elapsed="8.607625">Element with locator 'xpath=//input[@id="CustomerEmail"]' not found.</status>
+</test>
+<status status="FAIL" start="2026-04-11T10:53:10.670778" elapsed="8.911773"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login Page" id="s1" pass="0" fail="1" skip="0">Test Login Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

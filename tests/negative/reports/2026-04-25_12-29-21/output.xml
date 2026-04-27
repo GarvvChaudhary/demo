@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-25T12:29:22.076932" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Invalid Search Page" source="E:\Capgemini\gullylab\tests\negative\test_invalid_search_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-25T12:29:22.285041" elapsed="0.001151"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T12:29:22.286466" level="INFO">${url} = https://gullylabs.com/</msg>
+<var>${url}</var>
+<arg>baseurl</arg>
+<status status="PASS" start="2026-04-25T12:29:22.286335" elapsed="0.000158"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T12:29:22.286650" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-25T12:29:22.286568" elapsed="0.000103"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-25T12:29:22.286808" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-25T12:29:22.286734" elapsed="0.000092"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T12:29:22.287610" level="INFO">${BASE_URL} = https://gullylabs.com/</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T12:29:22.286922" elapsed="0.000731"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T12:29:22.288328" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T12:29:22.287751" elapsed="0.000610"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-25T12:29:22.288925" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-25T12:29:22.288440" elapsed="0.000516"/>
+</kw>
+<status status="PASS" start="2026-04-25T12:29:22.284504" elapsed="0.004512"/>
+</kw>
+<test id="s1-t1" name="TC008_Search_nonExisting_product" line="11">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-25T12:29:22.290073" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-25T12:29:22.289912" elapsed="3.870299"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-25T12:29:26.160393" elapsed="0.033053"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-25T12:29:22.289706" elapsed="3.904199"/>
+</kw>
+<kw name="Click search icon" owner="search_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-25T12:29:26.199976" level="INFO">Clicking element 'xpath=(//a[@href="/search"])[2]'.</msg>
+<msg time="2026-04-25T12:29:26.528920" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-25T12:29:26.529182" level="FAIL">Element with locator 'xpath=(//a[@href="/search"])[2]' not found.</msg>
+<arg>${search_icon}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-04-25T12:29:26.197908" elapsed="0.337737">Element with locator 'xpath=(//a[@href="/search"])[2]' not found.</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>CLICKS SEARCH ICON ON HOMEPAGE</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.536607" elapsed="0.000137"/>
+</kw>
+<doc>this will click on search icon</doc>
+<status status="FAIL" start="2026-04-25T12:29:26.196028" elapsed="0.341372">Element with locator 'xpath=(//a[@href="/search"])[2]' not found.</status>
+</kw>
+<kw name="Searching for wrong product" owner="search_page">
+<doc>here we search for the product</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.539235" elapsed="0.000191"/>
+</kw>
+<kw name="Click search" owner="search_page">
+<doc>searching</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.540231" elapsed="0.000176"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>15s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.540921" elapsed="0.000071"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${central_search_bar}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.541437" elapsed="0.000062"/>
+</kw>
+<kw name="Verify Search" owner="search_page">
+<doc>this will check for successful non existing product</doc>
+<status status="NOT RUN" start="2026-04-25T12:29:26.542262" elapsed="0.000077"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-25T12:29:26.544135" elapsed="6.341286"/>
+</kw>
+<status status="PASS" start="2026-04-25T12:29:26.543545" elapsed="6.342089"/>
+</kw>
+<doc>this will search for a product</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-25T12:29:22.289077" elapsed="10.597059">Element with locator 'xpath=(//a[@href="/search"])[2]' not found.</status>
+</test>
+<status status="FAIL" start="2026-04-25T12:29:22.078344" elapsed="10.810223"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Invalid Search Page" id="s1" pass="0" fail="1" skip="0">Test Invalid Search Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

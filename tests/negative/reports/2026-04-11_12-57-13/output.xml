@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-11T12:57:14.388933" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Invalid Search Page" source="E:\Capgemini\gullylab\tests\negative\test_invalid_search_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV}</arg>
+<status status="PASS" start="2026-04-11T12:57:14.656720" elapsed="0.001482"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:57:14.658519" level="INFO">${url} = https://gullylabs.com/</msg>
+<var>${url}</var>
+<arg>baseurl</arg>
+<status status="PASS" start="2026-04-11T12:57:14.658365" elapsed="0.000189"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:57:14.658765" level="INFO">${email} = moviedekhle123@gmail.com</msg>
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="PASS" start="2026-04-11T12:57:14.658655" elapsed="0.000138"/>
+</kw>
+<kw name="Get Env" owner="env_loader">
+<msg time="2026-04-11T12:57:14.658988" level="INFO">${pwd} = gully@movie</msg>
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="PASS" start="2026-04-11T12:57:14.658880" elapsed="0.000142"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:57:14.659907" level="INFO">${BASE_URL} = https://gullylabs.com/</msg>
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:57:14.659125" elapsed="0.000828"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:57:14.660787" level="INFO">${USER_EMAIL} = moviedekhle123@gmail.com</msg>
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:57:14.660060" elapsed="0.000774"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-04-11T12:57:14.661590" level="INFO">${USER_PWD} = gully@movie</msg>
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-04-11T12:57:14.660941" elapsed="0.000690"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:57:14.655967" elapsed="0.005735"/>
+</kw>
+<test id="s1-t1" name="TC008_Search_nonExisting_product" line="11">
+<kw name="Open Application" owner="common_resources" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:14.663005" level="INFO">Opening browser 'chrome' to base url 'https://gullylabs.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-11T12:57:14.662621" elapsed="7.058084"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-11T12:57:21.721078" elapsed="0.150449"/>
+</kw>
+<doc>Opens the application</doc>
+<status status="PASS" start="2026-04-11T12:57:14.662377" elapsed="7.209333"/>
+</kw>
+<kw name="Click search icon" owner="search_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:21.875093" level="INFO">Clicking element 'xpath=(//i[@class="g-search"])[2]'.</msg>
+<arg>${search_icon}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:57:21.873637" elapsed="1.455805"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:57:23.330574" level="INFO">CLICKS SEARCH ICON ON HOMEPAGE</msg>
+<arg>CLICKS SEARCH ICON ON HOMEPAGE</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:57:23.329877" elapsed="0.000825"/>
+</kw>
+<doc>this will click on search icon</doc>
+<status status="PASS" start="2026-04-11T12:57:21.873170" elapsed="1.457706"/>
+</kw>
+<kw name="Searching for wrong product" owner="search_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:23.338552" level="INFO">Clicking element 'xpath=//input[@id="Search-In-Template"]'.</msg>
+<arg>${search_bar}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:57:23.338134" elapsed="0.452105"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:23.791141" level="INFO">Typing text 'cricket ball' into text field 'xpath=//input[@id="Search-In-Template"]'.</msg>
+<arg>${search_bar}</arg>
+<arg>cricket ball</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-11T12:57:23.790593" elapsed="0.171995"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-04-11T12:57:23.964428" level="INFO">SEARCH FOR THE WRONG PRODUCT</msg>
+<arg>SEARCH FOR THE WRONG PRODUCT</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-04-11T12:57:23.963312" elapsed="0.001351"/>
+</kw>
+<doc>here we search for the product</doc>
+<status status="PASS" start="2026-04-11T12:57:23.337518" elapsed="0.627481"/>
+</kw>
+<kw name="Click search" owner="search_page">
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:23.967336" level="INFO">Sending key(s) ('ENTER',) to xpath=//input[@id="Search-In-Template"] element.</msg>
+<msg time="2026-04-11T12:57:24.287064" level="INFO">Pressing special key ENTER to element.</msg>
+<msg time="2026-04-11T12:57:24.287255" level="INFO">Releasing special key ENTER.</msg>
+<arg>${search_bar}</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-04-11T12:57:23.966156" elapsed="0.389406"/>
+</kw>
+<doc>searching</doc>
+<status status="PASS" start="2026-04-11T12:57:23.965725" elapsed="0.390458"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-04-11T12:57:54.361208" level="INFO">Slept 30 seconds.</msg>
+<arg>30s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-04-11T12:57:24.359134" elapsed="30.002529"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-04-11T12:57:59.697821" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-04-11T12:57:59.698324" level="FAIL">Element 'xpath=//input[@id="centralSearchInput"]' not visible after 5 seconds.</msg>
+<arg>${central_search_bar}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-04-11T12:57:54.363036" elapsed="5.339121">Element 'xpath=//input[@id="centralSearchInput"]' not visible after 5 seconds.</status>
+</kw>
+<kw name="Verify Search" owner="search_page">
+<doc>this will check for successful non existing product</doc>
+<status status="NOT RUN" start="2026-04-11T12:57:59.702844" elapsed="0.000057"/>
+</kw>
+<kw name="Close Application" owner="common_resources" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-04-11T12:57:59.703812" elapsed="6.442111"/>
+</kw>
+<status status="PASS" start="2026-04-11T12:57:59.703468" elapsed="6.442731"/>
+</kw>
+<doc>this will search for a product</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-11T12:57:14.661771" elapsed="51.485118">Element 'xpath=//input[@id="centralSearchInput"]' not visible after 5 seconds.</status>
+</test>
+<status status="FAIL" start="2026-04-11T12:57:14.391456" elapsed="51.758271"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Invalid Search Page" id="s1" pass="0" fail="1" skip="0">Test Invalid Search Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

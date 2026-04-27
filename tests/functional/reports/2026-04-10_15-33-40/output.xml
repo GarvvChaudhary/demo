@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-04-10T15:33:40.999155" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login Page" source="E:\Capgemini\gullylab\tests\functional\test_login_page.robot">
+<kw name="Load Environment" owner="common_resources" type="SETUP">
+<kw name="Load Env">
+<msg time="2026-04-10T15:33:41.636634" level="FAIL">No keyword with name 'Load Env' found.</msg>
+<arg>${ENV}</arg>
+<status status="FAIL" start="2026-04-10T15:33:41.636566" elapsed="0.000131">No keyword with name 'Load Env' found.</status>
+</kw>
+<kw name="Get Env">
+<var>${url}</var>
+<arg>base_url</arg>
+<status status="NOT RUN" start="2026-04-10T15:33:41.636893" elapsed="0.000031"/>
+</kw>
+<kw name="Get Env">
+<var>${email}</var>
+<arg>user_email</arg>
+<status status="NOT RUN" start="2026-04-10T15:33:41.637037" elapsed="0.000025"/>
+</kw>
+<kw name="Get Env">
+<var>${pwd}</var>
+<arg>user_password</arg>
+<status status="NOT RUN" start="2026-04-10T15:33:41.637166" elapsed="0.000025"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<arg>${BASE_URL}</arg>
+<arg>${url}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="NOT RUN" start="2026-04-10T15:33:41.637309" elapsed="0.000032"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<arg>${USER_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="NOT RUN" start="2026-04-10T15:33:41.637449" elapsed="0.000026"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<arg>${USER_PWD}</arg>
+<arg>${pwd}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="NOT RUN" start="2026-04-10T15:33:41.637565" elapsed="0.000024"/>
+</kw>
+<status status="FAIL" start="2026-04-10T15:33:41.633978" elapsed="0.003754">No keyword with name 'Load Env' found.</status>
+</kw>
+<test id="s1-t1" name="TC01_Login_User" line="11">
+<doc>Complete login process</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-10T15:33:41.637818" elapsed="0.000642">Parent suite setup failed:
+No keyword with name 'Load Env' found.</status>
+</test>
+<status status="FAIL" start="2026-04-10T15:33:41.003552" elapsed="0.636947">Suite setup failed:
+No keyword with name 'Load Env' found.</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test Login Page" id="s1" pass="0" fail="1" skip="0">Test Login Page</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-04-10T15:33:41.625424" level="ERROR">Error in file 'E:\Capgemini\gullylab\resources\common_resources.robot' on line 3: Importing library 'E:\Capgemini\gullylab\config\env_loader.py' failed: ModuleNotFoundError: No module named 'yaml'
+Traceback (most recent call last):
+  File "E:\Capgemini\gullylab\config\env_loader.py", line 1, in &lt;module&gt;
+    import yaml
+PYTHONPATH:
+  E:\Capgemini\gullylab\config
+  E:\Capgemini\gullylab\venv\Scripts\robot.exe
+  C:\Users\garvc\AppData\Local\Programs\Python\Python314\python314.zip
+  C:\Users\garvc\AppData\Local\Programs\Python\Python314\DLLs
+  C:\Users\garvc\AppData\Local\Programs\Python\Python314\Lib
+  C:\Users\garvc\AppData\Local\Programs\Python\Python314
+  E:\Capgemini\gullylab\venv
+  E:\Capgemini\gullylab\venv\Lib\site-packages</msg>
+</errors>
+</robot>
